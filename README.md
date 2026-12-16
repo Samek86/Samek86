@@ -6,7 +6,6 @@
 
 [![Tetra](https://img.shields.io/badge/Tetra-file%20explorer-0F766E?style=for-the-badge)](https://github.com/Samek86/Tetra)
 [![ScrollPocket2](https://img.shields.io/badge/ScrollPocket2-top%20pill%20workspace-0F71C4?style=for-the-badge)](https://github.com/Samek86/ScrollPocket2)
-[![clip-translator](https://img.shields.io/badge/clip--translator-tray%20translator-555?style=for-the-badge)](https://github.com/Samek86/clip-translator)
 
 </div>
 
@@ -23,11 +22,9 @@ A Windows file explorer forked from [Arke](https://github.com/Koimsurai/Arke) an
 ### 📌 [ScrollPocket2](https://github.com/Samek86/ScrollPocket2)
 A top-pill workspace for Windows, reworked from [PixelPerch](https://github.com/Rover1218/PixelPerch): favorites, Todo, calendar, clipboard, memo, weather and trains — one portable exe, Japanese-first UI.
 
-### 🌐 [clip-translator](https://github.com/Samek86/clip-translator)
-Clipboard translator in the system tray. Copy, press `Ctrl+Alt+T`, read. DeepL / Azure, Rust + Slint.
-
 ## Also building
 
+- **clip-translator** — clipboard translator in the system tray, Rust + Slint
 - **PoitoMark2** — a Markdown editor rewritten in Rust + GPUI, pixel-faithful to the original
 - **zocket** — a native Rocket.Chat desktop client in Rust + Slint (~68MB vs the official ~580MB)
 - **PoitoRag** — a Japanese-first agentic knowledge system
